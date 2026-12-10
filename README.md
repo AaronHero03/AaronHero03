@@ -30,8 +30,8 @@
 <div>
   <h3 align="left">🏆 Recent Highlights</h3>
   <ul>
-    <li>🥇 <b>1st Place — Tiendas 3B National Hackathon (2026):</b> Multi-agent document auditing system (Python, LangChain, LangGraph) achieving 97% accuracy and cutting audit time from 30 min to 10 sec.</li>
-    <li>🚀 <b>Winner — NASA Space Apps Challenge Guadalajara (2026):</b> Earth-analog site ranking system for Moon/Mars missions using NASA datasets.</li>
+    <li>🥇 <b>1st Place — Tiendas 3B National Hackathon (2026):</b> Multi-agent document auditing system (Python, LangChain, LangGraph) achieving 97% accuracy and cutting audit time from 30 min to 10 sec <i>(proprietary IP)</i>.</li>
+    <li>🚀 <b>Winner — NASA Space Apps Challenge Guadalajara (2026):</b> <a href="https://github.com/PlekDev/NasaSpaceApps">Earth-analog site ranking system</a> for Moon/Mars missions using NASA datasets.</li>
     <li>🧠 <b>1st Place — br4in.io International Hackathon:</b> <a href="https://github.com/PlekDev/Soude">BCI 2FA Authentication System</a> using ML on P300/MI brain signals (88% accuracy) out of 300+ global participants.</li>
   </ul>
 </div>
