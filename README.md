@@ -9,61 +9,60 @@
 
 <div align="center">
   <a href="https://github.com/AaronHero03">
-    <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=500&size=17&pause=1000&color=5C704D&center=true&vCenter=true&width=435&lines=Crafting+digital+gardens...;Listening+to+lo-fi+beats...;Writing+clean+code..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=500&size=17&pause=1000&color=5C704D&center=true&vCenter=true&width=435&lines=Crafting+digital+gardens...;Building+AI+agents+%26+full-stack+apps...;Listening+to+lo-fi+beats...;Writing+clean+code..." alt="Typing SVG" />
   </a>
 </div>
 
 <div>
   <h3 align="left">🕯️ The Current Chapter</h3>
-  <p align="left"><i>A quiet corner of the web where I brew code and tend to my digital plants. Always looking for the intersection of technology and art.</i></p>
+  <p align="left"><i>A quiet corner of the web where I brew code and tend to my digital plants. CS student at Tecnológico de Monterrey exploring the intersection of software engineering, AI, and thoughtful design.</i></p>
 </div>
 
 <div>
   <p align="left">
-    <b>🔭 Building:</b> Computer vision for Cell Counting<br>
-    <b>🌱 Cultivating:</b> Vision Computing<br>
-    <b>👯 Collaborating:</b> Open to open-source!<br>
-    <b>📫 Reach me:</b> aaron.hero1103@gmail.com
+    <b>🔭 Building:</b> Full-stack web platforms & Multi-Agent AI workflows<br>
+    <b>🌱 Cultivating:</b> Cloud architecture, Generative AI, and Computer Vision<br>
+    <b>👯 Collaborating:</b> Open to open-source & hackathons!<br>
+    <b>📫 Reach me:</b> <a href="mailto:aaron.hero1103@gmail.com">aaron.hero1103@gmail.com</a> | <a href="https://linkedin.com/in/aarón-emmanuel-hernández-rodríguez">LinkedIn</a>
   </p>
+</div>
+
+<div>
+  <h3 align="left">🏆 Recent Highlights</h3>
+  <ul>
+    <li>🥇 <b>1st Place — Tiendas 3B National Hackathon (2026):</b> Multi-agent document auditing system (Python, LangChain, LangGraph) achieving 97% accuracy and cutting audit time from 30 min to 10 sec.</li>
+    <li>🚀 <b>Winner — NASA Space Apps Challenge Guadalajara (2026):</b> Earth-analog site ranking system for Moon/Mars missions using NASA datasets.</li>
+    <li>🧠 <b>1st Place — br4in.io International Hackathon:</b> <a href="https://github.com/PlekDev/Soude">BCI 2FA Authentication System</a> using ML on P300/MI brain signals (88% accuracy) out of 300+ global participants.</li>
+  </ul>
 </div>
 
 <div>
   <h3 align="left">🪵 My Toolbox</h3>
   
   <p><b>💻 Programming Languages</b><br>
+    <a href="https://github.com/AaronHero03?tab=repositories&language=python"><img alt="Python" src="https://img.shields.io/badge/Python-%2314354C.svg?logo=python&logoColor=white"></a>
+    <a href="https://github.com/AaronHero03?tab=repositories&language=java"><img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?logo=java&logoColor=white"></a>
+    <a href="https://github.com/AaronHero03?tab=repositories&language=c%2B%2B"><img alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white"></a>
     <a href="https://github.com/AaronHero03?tab=repositories&language=c"><img alt="C" src="https://img.shields.io/badge/C-%2300599C.svg?logo=c&logoColor=white"></a>
-    <a href="https://github.com/AaronHero03?tab=repositories&language=c%2B%2B"><img alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white"></a> 
-    <a href="https://github.com/AaronHero03?tab=repositories&language=java"><img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?logo=java&logoColor=white"></a> 
-    <a href="https://github.com/AaronHero03?tab=repositories&language=python"><img alt="Python" src="https://img.shields.io/badge/Python-%2314354C.svg?logo=python&logoColor=white"></a> 
-    <a href="https://github.com/AaronHero03?tab=repositories&language=r"><img alt="R" src="https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white"></a>
-    <a href="#"><img alt="Markdown" src="https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white"></a> 
+    <a href="https://github.com/AaronHero03?tab=repositories&language=typescript"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?logo=typescript&logoColor=white"></a>
+    <a href="https://github.com/AaronHero03?tab=repositories&language=javascript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
   </p>
 
-  <p><b>🌐 Web Development</b><br>
-    <a href="https://github.com/AaronHero03?tab=repositories&language=javascript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?logo=javascript&logoColor=black"></a> 
+  <p><b>🌐 Web & Full-Stack</b><br>
+    <a href="#"><img alt="React" src="https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB"></a>
+    <a href="#"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000.svg?logo=nextdotjs&logoColor=white"></a>
+    <a href="#"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-6DA55F.svg?logo=node.js&logoColor=white"></a>
+    <a href="#"><img alt="Express.js" src="https://img.shields.io/badge/Express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB"></a>
     <a href="https://github.com/AaronHero03?tab=repositories&language=html"><img alt="HTML" src="https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white"></a>
-    <a href="https://github.com/AaronHero03?tab=repositories&language=css"><img alt="CSS" src="https://img.shields.io/badge/CSS-%231572B6.svg?logo=css3&logoColor=white"></a> 
-    <a href="https://github.com/AaronHero03?tab=repositories&language=typescript"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?logo=typescript&logoColor=white"></a> 
-    <a href="#"><img alt="React" src="https://custom-icon-badges.demolab.com/badge/React-%2314354C.svg?logo=react&logoColor=%2361DAFB"></a>
+    <a href="https://github.com/AaronHero03?tab=repositories&language=css"><img alt="CSS" src="https://img.shields.io/badge/CSS-%231572B6.svg?logo=css3&logoColor=white"></a>
+  </p>
+
+  <p><b>🤖 AI & Machine Learning</b><br>
+    <a href="#"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C.svg?logo=langchain&logoColor=white"></a>
+    <a href="#"><img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C.svg?logo=langchain&logoColor=white"></a>
+    <a href="#"><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8.svg?logo=opencv&logoColor=white"></a>
   </p>
   
-  <p><b>🗄️ Databases and Cloud</b><br>
-    <a href="https://github.com/AaronHero03?tab=repositories&language=sql"><img alt="SQL" src="https://img.shields.io/badge/SQL-%23025E8C.svg?logo=amazon-dynamodb&logoColor=white"></a> 
-    <a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white"></a>
-    <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F.svg?logo=mysql&logoColor=white"></a>
-    <a href="#"><img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white"></a>
-    <a href="#"><img alt="Postgres" src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white"></a>
-  </p>
-
-  <p><b>🎓 Education</b><br>
-    <a href="#"><img alt="Coursera" src="https://img.shields.io/badge/Coursera-0056D2?logo=coursera&logoColor=fff"></a>
-    <a href="#"><img alt="freeCodeCamp" src="https://img.shields.io/badge/freeCodeCamp-0A0A23?logo=freecodecamp&logoColor=fff"></a>
-    <a href="#"><img alt="GeeksForGeeks" src="https://img.shields.io/badge/GeeksforGeeks-298D46?logo=geeksforgeeks&logoColor=white"></a>
-    <a href="https://www.edx.org/u/tu-usuario"><img alt="edX" src="https://img.shields.io/badge/edX-%23bb262B.svg?logo=edx&logoColor=white"></a>
-  </p>
-</div>
-
-<div align="center">
-  <div align="center">
-  <img src="https://raw.githubusercontent.com/AaronHero03/AaronHero03/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</div>
+  <p><b>🗄️ Databases & Tools</b><br>
+    <a href="#"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?logo=postgresql&logoColor=white"></a>
+    <a href="#"><img alt="
